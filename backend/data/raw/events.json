@@ -1,0 +1,1602 @@
+[
+    {
+        "event_id": "EVT0063",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T12:54:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0034",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T12:57:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0138",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T12:57:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0013",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T13:01:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0042",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T13:01:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0122",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T13:09:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0157",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T13:10:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0002",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T13:16:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0171",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T13:21:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0170",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T13:22:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0127",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T13:24:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0083",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T13:27:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0106",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T13:27:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0074",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T13:29:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0140",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T13:30:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0129",
+        "developer_id": "DEV005",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T13:32:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0107",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T13:33:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0027",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T13:35:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0115",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T13:39:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0050",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T13:41:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0118",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T13:45:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0012",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T13:48:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0121",
+        "developer_id": "DEV005",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T13:48:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0182",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T13:48:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0100",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T13:49:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0132",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T13:49:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0090",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T13:50:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0028",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T13:54:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0197",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T13:58:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0009",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T13:59:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0177",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T13:59:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0062",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T14:02:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0172",
+        "developer_id": "DEV005",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T14:04:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0025",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T14:06:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0137",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T14:06:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0109",
+        "developer_id": "DEV004",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T14:07:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0031",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T14:09:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0114",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T14:14:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0033",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T14:16:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0035",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T14:16:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0089",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T14:16:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0058",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T14:31:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0190",
+        "developer_id": "DEV005",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T14:32:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0081",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T14:34:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0051",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T14:35:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0164",
+        "developer_id": "DEV004",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T14:35:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0060",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T14:38:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0044",
+        "developer_id": "DEV005",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T14:42:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0187",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T14:42:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0165",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T14:45:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0130",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T14:47:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0085",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T14:50:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0016",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T14:52:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0001",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T14:55:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0098",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T15:03:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0126",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T15:06:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0030",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T15:08:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0052",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T15:15:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0053",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T15:17:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0178",
+        "developer_id": "DEV005",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T15:18:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0018",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T15:31:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0054",
+        "developer_id": "DEV004",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T15:34:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0192",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T15:38:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0146",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T15:40:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0161",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T15:41:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0158",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T15:42:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0040",
+        "developer_id": "DEV005",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T15:44:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0096",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T15:44:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0131",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T15:45:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0134",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T15:53:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0150",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T15:55:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0105",
+        "developer_id": "DEV005",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T15:57:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0086",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T16:00:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0057",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T16:05:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0014",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T16:08:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0078",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T16:08:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0104",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T16:11:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0184",
+        "developer_id": "DEV005",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T16:15:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0195",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T16:22:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0019",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T16:28:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0087",
+        "developer_id": "DEV005",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T16:29:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0143",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T16:34:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0133",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T16:36:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0023",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T16:42:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0070",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T16:42:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0010",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T16:48:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0061",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T16:51:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0088",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T16:52:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0036",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T16:53:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0108",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T16:53:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0123",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T16:54:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0022",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T17:00:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0196",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T17:00:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0142",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T17:01:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0097",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T17:02:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0185",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T17:07:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0094",
+        "developer_id": "DEV005",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T17:11:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0084",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T17:27:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0055",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T17:32:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0045",
+        "developer_id": "DEV005",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T17:34:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0200",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T17:34:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0103",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T17:37:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0139",
+        "developer_id": "DEV005",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T17:44:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0095",
+        "developer_id": "DEV004",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T17:51:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0186",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T17:51:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0152",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T17:55:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0075",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T17:57:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0148",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T17:58:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0068",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T17:59:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0176",
+        "developer_id": "DEV005",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T18:02:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0117",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T18:05:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0153",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T18:08:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0102",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T18:10:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0101",
+        "developer_id": "DEV004",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T18:13:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0047",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T18:14:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0003",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T18:17:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0080",
+        "developer_id": "DEV004",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T18:17:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0043",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T18:18:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0162",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T18:18:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0181",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T18:18:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0049",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T18:19:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0111",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T18:20:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0065",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T18:23:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0073",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T18:23:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0136",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T18:23:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0059",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T18:24:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0079",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T18:25:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0099",
+        "developer_id": "DEV004",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T18:27:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0007",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T18:30:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0056",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T18:36:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0026",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T18:37:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0069",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T18:48:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0163",
+        "developer_id": "DEV004",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T18:49:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0076",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T18:54:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0064",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T18:57:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0077",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T18:58:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0159",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T18:58:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0119",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T18:59:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0198",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T18:59:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0048",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T19:04:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0125",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T19:07:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0194",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T19:08:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0113",
+        "developer_id": "DEV004",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T19:19:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0128",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T19:23:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0008",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T19:25:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0038",
+        "developer_id": "DEV005",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T19:29:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0067",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T19:30:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0174",
+        "developer_id": "DEV004",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T19:35:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0092",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T19:43:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0082",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T19:46:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0032",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T19:50:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0039",
+        "developer_id": "DEV005",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T19:54:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0154",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T19:54:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0167",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T20:00:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0017",
+        "developer_id": "DEV004",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T20:08:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0120",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T20:08:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0145",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T20:08:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0110",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T20:09:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0160",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T20:10:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0189",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T20:11:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0005",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T20:13:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0144",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T20:14:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0141",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T20:24:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0155",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T20:25:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0166",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T20:26:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0169",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T20:27:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0193",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T20:32:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0180",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T20:38:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0183",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T20:38:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0029",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T20:39:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0188",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T20:46:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0199",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T20:48:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0112",
+        "developer_id": "DEV004",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T20:49:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0071",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T20:51:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0175",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T20:55:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0135",
+        "developer_id": "DEV005",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T20:58:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0024",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T20:59:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0156",
+        "developer_id": "DEV004",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T20:59:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0046",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T21:00:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0072",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T21:30:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0124",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T21:32:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0191",
+        "developer_id": "DEV004",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T21:36:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0006",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T21:39:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0168",
+        "developer_id": "DEV004",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T21:48:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0093",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "commit",
+        "timestamp": "2026-12-15T21:59:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0021",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T22:06:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0011",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T22:07:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0149",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T22:11:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0147",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T22:19:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0179",
+        "developer_id": "DEV005",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T22:20:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0041",
+        "developer_id": "DEV004",
+        "team": "Team A",
+        "source": "jira",
+        "event_type": "comment",
+        "timestamp": "2026-12-15T22:21:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0151",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T22:24:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0015",
+        "developer_id": "DEV005",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "notification",
+        "timestamp": "2026-12-15T22:33:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0037",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T22:38:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0091",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T22:40:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0020",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T22:42:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0066",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "slack",
+        "event_type": "message",
+        "timestamp": "2026-12-15T22:43:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0116",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T22:44:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0004",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "github",
+        "event_type": "pull_request",
+        "timestamp": "2026-12-15T22:50:01.415500+00:00"
+    },
+    {
+        "event_id": "EVT0173",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "jira",
+        "event_type": "task_update",
+        "timestamp": "2026-12-15T22:51:01.415500+00:00"
+    }
+]

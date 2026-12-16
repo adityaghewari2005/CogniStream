@@ -1,0 +1,938 @@
+[
+    {
+        "event_id": "EVT0003",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T11:53:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0013",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-15T15:42:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0023",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T18:40:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0026",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T00:02:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0039",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T23:29:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0042",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-15T15:10:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0044",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T19:23:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0045",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T13:27:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0048",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T10:02:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0050",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T04:58:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0052",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T04:31:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0053",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T18:07:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0058",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T06:13:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0062",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T06:15:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0063",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T11:15:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0065",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T18:55:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0072",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T01:59:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0074",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T22:29:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0075",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T22:58:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0076",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T21:31:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0077",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T10:21:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0083",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T02:38:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0084",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T15:34:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0096",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T03:44:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0105",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T03:29:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0114",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T02:11:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0117",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T06:03:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0130",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-15T21:59:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0132",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T14:01:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0133",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T13:36:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0140",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T05:56:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0149",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T01:59:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0156",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T01:47:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0159",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T17:27:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0160",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T06:05:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0162",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-15T15:05:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0163",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T17:12:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0164",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T20:29:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0166",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T00:47:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0169",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T03:14:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0177",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T09:22:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0180",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T12:41:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0182",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T09:02:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0187",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T17:26:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0194",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T18:57:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0200",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-15T18:55:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0201",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T10:17:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0202",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T07:44:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0219",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T09:50:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0227",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T07:54:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0231",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T00:32:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0235",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T04:57:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0238",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T07:30:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0241",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T22:06:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0246",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T08:02:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0252",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-15T23:52:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0255",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T03:59:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0257",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T05:44:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0262",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T09:29:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0267",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T14:28:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0268",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T01:55:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0275",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T10:50:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0279",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T16:08:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0281",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-15T17:41:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0284",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T02:44:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0286",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T11:26:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0287",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T04:29:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0288",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T10:52:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0289",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T21:32:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0299",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T08:46:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0301",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-15T22:55:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0316",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T00:24:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0323",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T08:22:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0325",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T16:38:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0329",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T11:52:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0336",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T08:59:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0338",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T22:30:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0340",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T18:39:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0342",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T09:35:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0350",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T10:39:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0353",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T03:29:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0355",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T16:14:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0390",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T16:20:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0392",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T03:14:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0393",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T19:49:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0395",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-15T13:57:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0398",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T03:32:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0406",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T12:35:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0408",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T06:40:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0409",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-15T17:08:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0410",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T20:12:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0413",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T13:04:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0421",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T04:48:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0423",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T03:20:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0426",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T03:57:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0427",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T09:40:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0429",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-15T22:48:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0433",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T08:36:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0435",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T12:08:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0441",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T22:58:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0443",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T05:22:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0446",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-15T17:30:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0447",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-15T16:23:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0449",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T19:00:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0453",
+        "developer_id": "DEV002",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T02:31:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0461",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T08:50:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0462",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T03:33:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0463",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T11:37:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0467",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T16:25:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0469",
+        "developer_id": "DEV003",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T18:31:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0480",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-15T14:01:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0481",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T18:17:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0483",
+        "developer_id": "DEV002",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-15T18:15:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0485",
+        "developer_id": "DEV001",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "file_save",
+        "timestamp": "2026-12-16T09:52:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0486",
+        "developer_id": "DEV003",
+        "team": "Team B",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T12:09:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0498",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "coding",
+        "timestamp": "2026-12-16T12:07:38.923237+00:00"
+    },
+    {
+        "event_id": "EVT0499",
+        "developer_id": "DEV001",
+        "team": "Team A",
+        "source": "vscode",
+        "event_type": "idle",
+        "timestamp": "2026-12-16T12:54:38.923237+00:00"
+    }
+]
